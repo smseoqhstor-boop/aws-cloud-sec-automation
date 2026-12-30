@@ -1,0 +1,36 @@
+# Terraform 상태 파일 및 민감 변수 (절대 커밋 금지)
+**/.terraform/*
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log
+*.tfvars
+*.tfvars.json
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+.terraformrc
+terraform.rc
+
+# AWS 자격 증명 및 환경 변수 / 시크릿
+.env
+*.pem
+*.key
+credentials
+config.ini
+*_credentials.*
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+
+# OS & 에디터 임시 파일
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
